@@ -1,0 +1,23 @@
+.contact { background: var(--contact); padding-block: 2.75rem; }
+.layout { display: grid; grid-template-columns: 1fr 1.35fr; gap: 1.75rem clamp(2rem, 5vw, 4rem); align-items: center; }
+.contact h2 { font-size: clamp(1.7rem, 3.2vw, 2.1rem); }
+.invite { margin-top: .5rem; max-width: 40ch; line-height: 1.5; }
+.links { display: flex; flex-wrap: wrap; gap: .35rem 1.5rem; margin-top: .9rem; font-weight: 600; }
+.links a { text-underline-offset: .25em; }
+.links a:hover { text-decoration-thickness: 3px; }
+.city { margin-top: .5rem; font-size: 1rem; }
+.panel { background: #fff; border-radius: 12px; padding-inline: 1.25rem; }
+.row { display: flex; align-items: center; gap: .75rem 1rem; padding-block: 1rem; }
+.row + .row { border-top: 1px solid var(--line); }
+.row svg { flex: none; width: 2.4rem; height: 2.4rem; padding: .6rem; border-radius: 50%; background: var(--chip); fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.value { flex: 1; min-width: 0; }
+.row h3 { font-size: .95rem; font-weight: 500; color: var(--muted); }
+.row p { font-weight: 650; line-height: 1.4; overflow-wrap: anywhere; }
+.actions { display: flex; gap: .5rem; }
+.actions a, .actions button { padding: .4rem .9rem; border: 1px solid var(--accent); border-radius: 7px; font-size: .95rem; font-weight: 600; line-height: 1.5; text-align: center; text-decoration: none; }
+.actions a { background: var(--accent); color: var(--on-accent); }
+.actions a:hover { background: var(--ink); border-color: var(--ink); }
+.actions button { background: none; color: var(--accent); min-width: 5.4rem; }
+.actions button:hover { background: var(--chip); }
+@media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .row { flex-wrap: wrap; } .value { flex-basis: 60%; } .actions { flex-basis: 100%; } .actions > * { flex: 1; } }

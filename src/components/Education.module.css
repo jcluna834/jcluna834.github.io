@@ -1,0 +1,10 @@
+.degrees { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 2.5rem; }
+.degrees li { background: var(--alt); border-radius: 10px; padding: 1.6rem; }
+.degrees h3 { font-size: 1.4rem; font-weight: 700; margin-top: .5rem; }
+.degrees p, .extras span { color: var(--muted); }
+.year { color: var(--accent); font-weight: 650; font-size: 1.1rem; }
+.extras { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 2rem 1.25rem; margin-top: 2.5rem; }
+.extras h3 { font-size: 1.1rem; font-weight: 650; color: var(--ink); padding-bottom: .6rem; border-bottom: 1px solid var(--line); }
+.extras li { margin-top: .9rem; }
+.extras strong { display: block; font-weight: 650; }
+@media (max-width: 760px) { .degrees { grid-template-columns: 1fr; } }

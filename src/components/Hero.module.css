@@ -1,0 +1,17 @@
+.hero { display: grid; grid-template-columns: 1fr clamp(14rem, 27vw, 19rem); gap: clamp(2rem, 7vw, 6rem); align-items: center; padding-block: clamp(3rem, 9vw, 7rem); }
+.hero h1 { font-size: clamp(3rem, 8.4vw, 6rem); font-weight: 820; font-stretch: 122%; letter-spacing: -.04em; line-height: .95; }
+/* The photo's edge fades out over a blurred halo. */
+.photo { position: relative; }
+.photo::before { content: ''; position: absolute; inset: -4%; border-radius: 50%; background: var(--halo); filter: blur(28px); }
+.photo img { position: relative; display: block; width: 100%; height: auto; mask-image: radial-gradient(circle closest-side, #000 80%, transparent 100%); }
+.role { font-size: clamp(1.2rem, 2.2vw, 1.5rem); font-weight: 600; color: var(--accent); line-height: 1.35; margin-top: 1.25rem; }
+.pitch { color: var(--muted); max-width: 58ch; margin-top: 1rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.actions a { padding: .7rem 1.35rem; border: 1px solid var(--line); border-radius: 8px; font-weight: 650; text-decoration: none; }
+.actions a:hover { border-color: var(--accent); }
+.actions .primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.actions .primary:hover { background: var(--ink); border-color: var(--ink); }
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; gap: 2rem; }
+  .photo { order: -1; width: 12rem; }
+}

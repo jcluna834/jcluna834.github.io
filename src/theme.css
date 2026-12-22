@@ -1,0 +1,9 @@
+/* The whole palette. Change it here and the site follows. */
+:root {
+  --bg: #eef3f3; --alt: #ffffff; --card: #eef3f3; --chip: #dbe7e7; --line: #c3d2d3;
+  --ink: #0e3b43; --muted: #46656a; --accent: #146470; --on-accent: #ffffff;
+  --band: #0e3b43; --band-muted: #cfe0e1; --band-line: #2d5860;
+  --industry: #84cdc8; --university: #f2b134; --bar-ink: #0e3b43;
+  --industry-mark: #3f9c98; --university-mark: #f2b134;
+  --contact: #f2b134; --halo: #84cdc8;
+}

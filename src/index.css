@@ -1,0 +1,15 @@
+@font-face { font-family: Archivo; src: url(./assets/archivo.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+:root { --pad: clamp(1.25rem, 5vw, 3rem); }
+* { box-sizing: border-box; margin: 0; }
+html { color-scheme: light; scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { font: 400 1.0625rem/1.6 Archivo, Arial, sans-serif; color: var(--ink); background: var(--bg); -webkit-text-size-adjust: 100%; }
+a { color: inherit; }
+ul, ol { list-style: none; padding: 0; }
+button { font: inherit; color: inherit; cursor: pointer; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 750; font-stretch: 112%; letter-spacing: -.02em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.wrap { max-width: 72rem; margin-inline: auto; padding-inline: var(--pad); }
+.section { padding-block: clamp(3.5rem, 8vw, 6rem); }
+.alt { background: var(--alt); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
